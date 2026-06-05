@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Green-Digital Project Prioritisation Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Vietnam-Singapore working group</p>
+          <h1>Green-Digital Project Prioritisation Assistant</h1>
+          <p class="hero-copy">
+            Review the 2026-2027 pilot pipeline, surface data issues, and identify the three strongest candidates for executive support.
+          </p>
+        </div>
+        <div class="status-panel" aria-live="polite">
+          <span class="status-dot"></span>
+          <div>
+            <strong id="loadStatus">Loading project data</strong>
+            <span id="datasetSummary">Reading data.csv and dictionary.csv</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="grid two-column">
+        <article class="card" id="qualitySection">
+          <div class="section-heading">
+            <span>1</span>
+            <div>
+              <h2>Data Quality Warnings</h2>
+              <p>Issues to resolve before final investment or policy decisions.</p>
+            </div>
+          </div>
+          <div id="warnings" class="warning-list"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-heading">
+            <span>2</span>
+            <div>
+              <h2>Priority Settings</h2>
+              <p>Adjust the emphasis for the current pilot-support discussion.</p>
+            </div>
+          </div>
+          <div class="slider-stack">
+            <label class="slider-row">
+              <span>Climate impact</span>
+              <output id="climateWeightValue">40</output>
+              <input id="climateWeight" type="range" min="0" max="100" value="40">
+            </label>
+            <label class="slider-row">
+              <span>Readiness</span>
+              <output id="readinessWeightValue">35</output>
+              <input id="readinessWeight" type="range" min="0" max="100" value="35">
+            </label>
+            <label class="slider-row">
+              <span>Singapore partner relevance</span>
+              <output id="partnerWeightValue">25</output>
+              <input id="partnerWeight" type="range" min="0" max="100" value="25">
+            </label>
+          </div>
+          <p class="method-note">
+            Ranking also includes data quality and implementation risk as fixed safeguards.
+          </p>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <span>3</span>
+          <div>
+            <h2>Top 3 Recommended Projects</h2>
+            <p>Current shortlist based on weighted impact, readiness, data confidence, delivery risk and Singapore relevance.</p>
+          </div>
+        </div>
+        <div id="topProjects" class="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <div class="brief-toolbar">
+          <div class="section-heading">
+            <span>4</span>
+            <div>
+              <h2>Executive Brief</h2>
+              <p>A concise note for ministers, ambassadors, banks, investors and corporate strategy leaders.</p>
+            </div>
+          </div>
+          <button id="generateBrief" type="button">Generate Brief</button>
+        </div>
+        <div id="briefOutput" class="brief-output empty-state">
+          Click Generate Brief to create a leadership-ready summary from the current priority settings.
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

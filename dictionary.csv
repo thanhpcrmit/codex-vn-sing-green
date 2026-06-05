@@ -1,0 +1,11 @@
+﻿Column,Meaning,Example / allowed values
+project_id,Unique project code. One duplicate is intentionally included for data-audit practice.,"P001, P002"
+province_region,Where the project is located. Some HCMC labels are intentionally inconsistent.,"HCMC, TP.HCM, Ho Chi Minh City"
+sector,Broad project category.,"Industrial park, Energy efficiency, SME reporting"
+project_name,Short human-readable project description.,Factory smart meter and energy efficiency retrofit
+estimated_capex_usd_m,Estimated capital expenditure in million USD. One value is intentionally stored as text.,"8.5, 24.0, USD 18.5m"
+expected_co2e_reduction_tpy,Expected annual emissions reduction in tonnes CO2e per year. Some values are missing or text.,"21000, about 52000"
+readiness_score_100,Practical readiness score from 0 to 100. Higher means easier to pilot.,42 to 92
+data_quality_score_100,Confidence in the data from 0 to 100. Higher means more reliable.,48 to 95; one missing value
+implementation_risk,Simple risk rating for delivery.,"Low, Medium, High"
+singapore_partner_relevance,How strongly the project connects to possible Vietnam-Singapore cooperation.,"Low, Medium, High"

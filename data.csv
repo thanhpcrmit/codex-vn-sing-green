@@ -1,0 +1,37 @@
+﻿project_id,province_region,sector,project_name,estimated_capex_usd_m,expected_co2e_reduction_tpy,readiness_score_100,data_quality_score_100,implementation_risk,singapore_partner_relevance
+P001,Binh Duong,Energy efficiency,Factory energy audit and smart meter retrofit - Binh Duong,26.3,"14,024",72,56,Medium,Medium
+P002,Can Tho,Energy efficiency,Factory energy audit and smart meter retrofit - Can Tho,15.6,"6,976",67,82,Medium,Medium
+P003,Binh Duong,Industrial park,VSIP 2.0 smart energy and emissions monitoring - Binh Duong,24.0,"42,000",78,88,Medium,High
+P004,TP.HCM,Industrial park,VSIP-style smart energy and emissions monitoring - TP.HCM,24.9,"40,298",62,71,Low,Medium
+P005,HCMC,SME reporting,AI-enabled SME sustainability reporting tool - HCMC,13.5,"3,617",79,52,Medium,Medium
+P005,Dong Nai,Energy efficiency,Factory energy audit and smart meter retrofit - Dong Nai,4.1,"15,606",91,73,Medium,High
+P007,Binh Duong,Energy efficiency,Factory energy audit and smart meter retrofit - Binh Duong,23.7,"15,482",67,56,Medium,High
+P008,Ba Ria-Vung Tau,Green building,Commercial building energy retrofit - Ba Ria-Vung Tau,29.4,"5,664",66,92,Low,Medium
+P009,Can Tho,Energy efficiency,Factory energy audit and smart meter retrofit - Can Tho,22.8,,88,79,Medium,Medium
+P010,Ba Ria-Vung Tau,Waste and circular economy,Industrial waste sorting and materials recovery - Ba Ria-Vung Tau,12.4,"5,832",59,70,Medium,High
+P011,Long An,Energy efficiency,Factory smart meter and energy efficiency retrofit - Long An,8.5,"21,000",86,91,Low,High
+P012,TP.HCM,Green building,Commercial building energy retrofit - TP.HCM,10.4,"7,040",78,66,Medium,High
+P013,Can Tho,SME reporting,AI-enabled SME sustainability reporting tool - Can Tho,14.9,"2,596",64,,Medium,High
+P014,TP.HCM,Energy efficiency,Factory energy audit and smart meter retrofit - TP.HCM,22.5,"19,833",84,74,Medium,Low
+P015,Da Nang,Green building,Commercial building energy retrofit - Da Nang,9.9,"12,064",82,93,Medium,High
+P016,Ba Ria-Vung Tau,Water,Smart water monitoring for industrial zones - Ba Ria-Vung Tau,12.9,"6,808",63,50,High,Medium
+P017,Da Nang,Water,Smart water monitoring for industrial zones - Da Nang,USD 18.5m,"10,317",79,90,Low,Low
+P018,TP.HCM,Waste and circular economy,Industrial waste sorting and materials recovery - TP.HCM,14.0,"9,293",79,83,High,High
+P019,Dong Nai,SME reporting,AI-enabled SME sustainability reporting platform - Dong Nai,3.2,"6,500",84,89,Low,High
+P020,HCMC,Energy efficiency,Factory energy audit and smart meter retrofit - HCMC,26.0,"8,267",89,58,Low,High
+P021,Da Nang,Green building,Commercial building energy retrofit - Da Nang,7.0,"11,645",82,63,High,High
+P022,Quang Ninh,Waste and circular economy,Industrial waste sorting and materials recovery - Quang Ninh,11.9,"16,236",73,78,Low,High
+P023,HCMC,Waste and circular economy,Industrial waste sorting and materials recovery - HCMC,12.8,about 52000,59,95,Medium,Low
+P024,HCMC,Waste and circular economy,Industrial waste sorting and materials recovery - HCMC,31.8,"14,827",49,67,Medium,Medium
+P025,Da Nang,Waste and circular economy,Industrial waste sorting and materials recovery - Da Nang,5.9,"19,488",60,76,Low,High
+P026,Ba Ria-Vung Tau,Energy efficiency,Factory energy audit and smart meter retrofit - Ba Ria-Vung Tau,15.9,"19,879",78,53,Medium,High
+P027,Binh Duong,Energy efficiency,Factory energy audit and smart meter retrofit - Binh Duong,15.0,"17,118",90,65,Low,High
+P028,Ba Ria-Vung Tau,Industrial park,Large low-carbon industrial hub concept - Ba Ria-Vung Tau,35.0,"120,000",42,48,High,High
+P029,Binh Duong,Energy efficiency,Factory energy audit and smart meter retrofit - Binh Duong,23.3,"23,713",91,55,High,Low
+P030,TP.HCM,Waste and circular economy,Industrial waste sorting and materials recovery - TP.HCM,15.1,"19,773",58,53,Low,High
+P031,Can Tho,Waste and circular economy,Circular waste sorting and materials recovery pilot - Can Tho,6.8,"16,000",76,82,Medium,Medium
+P032,HCMC,Green building,Commercial building energy retrofit - TP.HCM,7.9,"6,566",85,84,Low,Low
+P033,TP.HCM,Logistics,Low-emission logistics and route optimisation - Binh Duong,3.2,"20,623",77,83,Low,High
+P034,Ho Chi Minh City,Energy efficiency,Factory energy audit and smart meter retrofit - TP.HCM,3.8,"8,226",86,75,Low,High
+P035,Can Tho,Waste and circular economy,Industrial waste sorting and materials recovery - Can Tho,21.4,"6,686",71,86,Medium,High
+P036,Ho Chi Minh City,Water,Smart water monitoring for industrial zones - Ho Chi Minh City,23.9,"7,147",57,58,Medium,Medium
